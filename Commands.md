@@ -1,1 +1,12 @@
 Cogs:
+- [Admin](https://github.com/nath1100/Kamikaze-Bot/wiki/Admin)
+- [Extras](https://github.com/nath1100/Kamikaze-Bot/wiki/Extras)
+- [Generic](https://github.com/nath1100/Kamikaze-Bot/wiki/Generic)
+- [Internet](https://github.com/nath1100/Kamikaze-Bot/wiki/Internet)
+- [Kancolle](https://github.com/nath1100/Kamikaze-Bot/wiki/Kancolle)
+- [Keywords](https://github.com/nath1100/Kamikaze-Bot/wiki/Keywords)
+- [Loader](https://github.com/nath1100/Kamikaze-Bot/wiki/Loader)
+- [Music](https://github.com/nath1100/Kamikaze-Bot/wiki/Music)
+- [Nsfw](https://github.com/nath1100/Kamikaze-Bot/wiki/Nsfw)
+- [Soku](https://github.com/nath1100/Kamikaze-Bot/wiki/Soku)
+- [Wows](https://github.com/nath1100/Kamikaze-Bot/wiki/Wows)
