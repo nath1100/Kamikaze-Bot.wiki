@@ -1,4 +1,4 @@
-Cogs:
+# Cogs
 - [Admin](https://github.com/nath1100/Kamikaze-Bot/wiki/Admin)
 - [Extras](https://github.com/nath1100/Kamikaze-Bot/wiki/Extras)
 - [Generic](https://github.com/nath1100/Kamikaze-Bot/wiki/Generic)
