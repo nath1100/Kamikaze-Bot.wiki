@@ -1,0 +1,1 @@
+[Home](https://github.com/nath1100/Kamikaze-Bot/wiki)
