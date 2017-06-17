@@ -1,3 +1,3 @@
-Welcome to the Kamikaze-Bot wiki!
+# Welcome to the Kamikaze-Bot wiki!
 
 - [Commands](https://github.com/nath1100/Kamikaze-Bot/wiki/Commands)
